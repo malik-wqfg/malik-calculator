@@ -14,23 +14,12 @@ int main()
     int classes, homework, quizzes, tests, project, finalExam;
     double finalGrade;
 
-    cout << "How many classes did you attend? ";
-    cin >> classes;           // 32
-
-    cout << "How many total points did you score on homeworks? ";
-    cin >> homework;          // 95
-
-    cout << "How many total points did you score on quizzes? ";
-    cin >> quizzes;           //135
-
-    cout << "How many total points did you score on tests? ";
-    cin >> tests;             // 185
-
-    cout << "How many total points did you score on the final project? ";
-    cin >> project;           // 99
-
-    cout << "How many total points did you score on the final exam? ";
-    cin >> finalExam;         // 92
+    cin >> classes;
+    cin >> homework;
+    cin >> quizzes;
+    cin >> tests;
+    cin >> project;
+    cin >> finalExam;
 
     finalGrade = (classes + homework + quizzes + tests + project + finalExam) / 682.0 * 100.0;
 
